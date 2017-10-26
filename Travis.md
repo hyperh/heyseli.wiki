@@ -6,6 +6,11 @@
     1. Build branch updates: `On`
     1. Build pull request updates: `Off`
 
+# Deploy
+
+1. Commit a change to `master` branch
+1. Travis will notice this and start the build and deployment process 
+
 # Tips
 
 ## `fatal: Couldn't find remote ref refs/pull/649/merge`
