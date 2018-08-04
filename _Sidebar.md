@@ -1,5 +1,7 @@
-# Installation
+# Getting Started
+
+1. [[Installation]]
 
 # Deployment
 
-- [[Travis]]
+1. [[Travis]]
